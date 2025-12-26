@@ -1,0 +1,399 @@
+{
+  "seatAvailability": [
+    {
+      "id": 1,
+      "from": "CHENNAI",
+      "to": "MADURAI",
+      "trainNo": "12627",
+      "trainName": "Tamil Nadu Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 12 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 2,
+      "from": "CHENNAI",
+      "to": "COIMBATORE",
+      "trainNo": "12628",
+      "trainName": "Coimbatore Superfast",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 30 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 6 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 3,
+      "from": "CHENNAI",
+      "to": "TIRUCHIRAPPALLI",
+      "trainNo": "12629",
+      "trainName": "Trichy Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 8 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 4,
+      "from": "CHENNAI",
+      "to": "VELLORE",
+      "trainNo": "12630",
+      "trainName": "Vellore Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 18 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 5,
+      "from": "MADURAI",
+      "to": "SALEM",
+      "trainNo": "12631",
+      "trainName": "Salem Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 22 },
+        { "class": "3A", "available": 9 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 6,
+      "from": "CHENNAI",
+      "to": "ERODE",
+      "trainNo": "12632",
+      "trainName": "Erode Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 7 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 7,
+      "from": "CHENNAI",
+      "to": "THANJAVUR",
+      "trainNo": "12633",
+      "trainName": "Thanjavur Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 18 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 8,
+      "from": "MADURAI",
+      "to": "TIRUNELVELI",
+      "trainNo": "12634",
+      "trainName": "Tirunelveli Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 8 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 9,
+      "from": "MADURAI",
+      "to": "KANYAKUMARI",
+      "trainNo": "12635",
+      "trainName": "Kanyakumari Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 10,
+      "from": "MADURAI",
+      "to": "SENGOTTAI",
+      "trainNo": "12636",
+      "trainName": "Sengottai Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 8 },
+        { "class": "1A", "available": 3 }
+      ]
+    },
+
+    {
+      "id": 11,
+      "from": "VIRUDHUNAGAR",
+      "to": "KANYAKUMARI",
+      "trainNo": "12637",
+      "trainName": "Kanyakumari Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 15 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 12,
+      "from": "VIRUDHUNAGAR",
+      "to": "TIRUNELVELI",
+      "trainNo": "12638",
+      "trainName": "Tirunelveli Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 30 },
+        { "class": "3A", "available": 12 },
+        { "class": "2A", "available": 6 },
+        { "class": "1A", "available": 3 }
+      ]
+    },
+    {
+      "id": 13,
+      "from": "VIRUDHUNAGAR",
+      "to": "THIRUCHENDUR",
+      "trainNo": "12639",
+      "trainName": "Thiruchendur Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 12 },
+        { "class": "2A", "available": 6 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 14,
+      "from": "MADURAI",
+      "to": "THIRUCHENDUR",
+      "trainNo": "12640",
+      "trainName": "Guruvayur Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 15,
+      "from": "MADURAI",
+      "to": "THOOTHUKUDI",
+      "trainNo": "12641",
+      "trainName": "Thoothukudi Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+
+    {
+      "id": 16,
+      "from": "VIRUDHUNAGAR",
+      "to": "KOLLAM",
+      "trainNo": "12642",
+      "trainName": "Kollam Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 15 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 17,
+      "from": "MADURAI",
+      "to": "SRIVILLIPUTHUR",
+      "trainNo": "12643",
+      "trainName": "Srivilliputhur Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 10 },
+        { "class": "3A", "available": 5 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 18,
+      "from": "MADURAI",
+      "to": "CHENNAI",
+      "trainNo": "12644",
+      "trainName": "Tamil Nadu Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 12 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 19,
+      "from": "COIMBATORE",
+      "to": "CHENNAI",
+      "trainNo": "12645",
+      "trainName": "Coimbatore Superfast",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 30 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 6 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 20,
+      "from": "TIRUCHIRAPPALLI",
+      "to": "CHENNAI",
+      "trainNo": "12646",
+      "trainName": "Trichy Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 8 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+
+    {
+      "id": 21,
+      "from": "VELLORE",
+      "to": "CHENNAI",
+      "trainNo": "12647",
+      "trainName": "Vellore Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 18 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 22,
+      "from": "SALEM",
+      "to": "MADURAI",
+      "trainNo": "12648",
+      "trainName": "Salem Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 22 },
+        { "class": "3A", "available": 9 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 23,
+      "from": "ERODE",
+      "to": "CHENNAI",
+      "trainNo": "12649",
+      "trainName": "Erode Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 7 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 24,
+      "from": "THANJAVUR",
+      "to": "CHENNAI",
+      "trainNo": "12650",
+      "trainName": "Thanjavur Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 18 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 3 },
+        { "class": "1A", "available": 1 }
+      ]
+    },
+    {
+      "id": 25,
+      "from": "TIRUNELVELI",
+      "to": "MADURAI",
+      "trainNo": "12651",
+      "trainName": "Tirunelveli Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 8 },
+        { "class": "2A", "available": 4 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 26,
+      "from": "KANYAKUMARI",
+      "to": "MADURAI",
+      "trainNo": "12652",
+      "trainName": "Kanyakumari Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 10 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    },
+    {
+      "id": 27,
+      "from": "SENDOTTAI",
+      "to": "MADURAI",
+      "trainNo": "12653",
+      "trainName": "Sengottai Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 25 },
+        { "class": "3A", "available": 6 },
+        { "class": "2A", "available": 8 },
+        { "class": "1A", "available": 3 }
+      ]
+    },
+    {
+      "id": 28,
+      "from": "KOLLAM",
+      "to": "VIRUDHUNAGAR",
+      "trainNo": "12654",
+      "trainName": "Kollam Express",
+      "date": "2025-12-26",
+      "seats": [
+        { "class": "SL", "available": 20 },
+        { "class": "3A", "available": 15 },
+        { "class": "2A", "available": 5 },
+        { "class": "1A", "available": 2 }
+      ]
+    }
+  ]
+}

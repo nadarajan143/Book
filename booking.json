@@ -1,0 +1,34 @@
+{
+  "bookings": [
+    {
+      "id": 1766713063802,
+      "from": "madurai",
+      "to": "sengottai",
+      "passengerType": "Adult",
+      "seatClass": "Sleeper",
+      "adults": 3,
+      "children": 3,
+      "bookingDate": "2025-12-26"
+    },
+    {
+      "id": 1766713247105,
+      "from": "viruthunagar",
+      "to": "kanniyakumari",
+      "passengerType": "Child",
+      "seatClass": "Sleeper",
+      "adults": 2,
+      "children": 3,
+      "bookingDate": "2025-12-26"
+    },
+    {
+      "id": 1766713395195,
+      "from": "viruthunagar",
+      "to": "thirunalveli",
+      "passengerType": "Adult",
+      "seatClass": "Sleeper",
+      "adults": 3,
+      "children": 2,
+      "bookingDate": "2025-12-26"
+    }
+  ]
+}

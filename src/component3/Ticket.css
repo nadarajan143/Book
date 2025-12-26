@@ -1,0 +1,57 @@
+/* Ticketbook.css */
+
+.ticket-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.ticket-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.ticket-container input,
+.ticket-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.ticket-container label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.ticket-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.ticket-container button:hover {
+  background-color: #0056b3;
+}
+
+.passenger-count {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.passenger-count div {
+  flex: 1;
+}
