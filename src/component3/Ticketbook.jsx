@@ -55,7 +55,7 @@ function Ticketbook() {
         value={from}
         onChange={(e) => setFrom(e.target.value)}
       />
-
+      <br/>
       <input
         className="ticket-input"
         type="text"
@@ -63,7 +63,7 @@ function Ticketbook() {
         value={to}
         onChange={(e) => setTo(e.target.value)}
       />
-
+     <br/>
       <select
         className="ticket-input"
         value={passengerType}
@@ -73,7 +73,7 @@ function Ticketbook() {
         <option value="Adult">Adult</option>
         <option value="Child">Child</option>
       </select>
-
+      <br/>
       <select
         className="ticket-input"
         value={seatClass}

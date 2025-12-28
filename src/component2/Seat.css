@@ -1,61 +1,71 @@
+
 .seat-container {
-  max-width: 500px;
-  margin: 30px auto;
-  padding: 20px;
-  background-color: #f4f8ff;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 420px;
+  margin: auto;
+  margin-bottom: 20px;
+  padding: 25px;
+  background: #f7f9fb;
+  border-radius: 10px;
   font-family: Arial, sans-serif;
 }
-
 .seat-title {
   text-align: center;
-  margin-bottom: 15px;
-  color: #333;
+  color: #0b3c5d;
+  margin-bottom: 20px;
+  font-weight: bold;
 }
-
 .seat-input {
   width: 100%;
-  padding: 8px;
-  margin-bottom: 10px;
+  box-sizing: border-box;   
+  padding: 12px;
+  margin-bottom: 15px;
   border: 1px solid #ccc;
-  border-radius: 4px;
-}
-
-.seat-button {
-  width: 100%;
-  padding: 10px;
-  background-color: #28a745;
-  color: white;
-  border: none;
-  border-radius: 5px;
+  border-radius: 10px;
+  font-size: 15px;
   cursor: pointer;
-  font-size: 16px;
 }
-
-.seat-button:hover {
-  background-color: #218838;
+.seat-button {
+  text-align: center;
 }
-
+.seat-btn {
+    padding: 15px;
+    border-radius: 20px;
+    background-color: #c62828;
+    color:#ffffff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.seat-btn a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+}
+.seat-btn:hover{
+    background-color: #f60f0f;
+}
 .result-box {
-  margin-top: 15px;
+  margin-top: 20px;
   padding: 15px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  background-color: #fff;
+  background: #ffffff;
+  /* border-left: 5px solid #0b3c5d; */
+  border-radius: 6px;
 }
 
 .train-name {
+  color: #0b3c5d;
   margin-bottom: 10px;
-  color: #007bff;
 }
 
 .seat-row {
-  padding: 4px 0;
-}
-
-.no-result {
-  margin-top: 10px;
-  color: red;
+  margin: auto;
+  color: #2e7d32;
   text-align: center;
+}
+.no-result {
+  margin-top: 15px;
+  text-align: center;
+  color: #c62828;
+  font-weight: bold;
 }

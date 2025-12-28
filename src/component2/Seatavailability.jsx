@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import './Seat.css';
+import { Link } from "react-router-dom";
 
 function SeatAvailability() {
   const [data, setData] = useState([]);
@@ -32,24 +33,24 @@ function SeatAvailability() {
         className="seat-input"
         placeholder="From"
         value={from}
-        onChange={(e) => setFrom(e.target.value)}
-      />
-
+        onChange={(e) => setFrom(e.target.value)}/>
+        <br/>
       <input
         className="seat-input"
         placeholder="To"
         value={to}
-        onChange={(e) => setTo(e.target.value)}
-      />
-
-      <button className="seat-button" onClick={handleSearch}>Check Seats</button>
-
+        onChange={(e) => setTo(e.target.value)}/>
+        <br/>
+      <div className="seat-button">
+      <button className='seat-btn'onClick={handleSearch}>Check Seats</button>
+      <button className="seat-btn"><Link to='/Ticket'>BookTicket</Link></button>
+      </div>
       {result && (
         <div className="result-box">
           <h3 className="train-name">{result.trainName} ({result.trainNo})</h3>
           {result.seats.map((s, i) => (
             <p className="seat-row" key={i}>
-              <b>{s.class}</b> : {s.available} seats available
+            <b>{s.class}</b> :{s.available} seats available
             </p>
           ))}
         </div>
